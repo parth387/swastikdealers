@@ -1,0 +1,1007 @@
+.property-detail-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.back-button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid #7a1f1f;
+  background-color: transparent;
+  color: #7a1f1f;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background-color: #7a1f1f;
+  color: #ffffff;
+}
+
+.property-detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* Image Carousel */
+.image-carousel {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.carousel-main {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.carousel-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+  color: #7a1f1f;
+  font-weight: bold;
+}
+
+.carousel-btn:hover {
+  background-color: #7a1f1f;
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.prev {
+  left: 15px;
+}
+
+.carousel-btn.next {
+  right: 15px;
+}
+
+.image-counter {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.carousel-thumbnails {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.carousel-thumbnails img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  opacity: 0.6;
+}
+
+.carousel-thumbnails img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.carousel-thumbnails img.active {
+  border-color: #7a1f1f;
+  opacity: 1;
+}
+
+.no-image {
+  width: 100%;
+  height: 500px;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  color: #999;
+}
+
+/* Property Info */
+.property-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.property-header-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.property-header-detail .property-bhk {
+  background-color: #7a1f1f;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-right: 10px;
+}
+
+.property-header-detail .property-type {
+  background-color: #f0f0f0;
+  color: #555;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.admires-count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7a1f1f;
+}
+
+.property-title-detail {
+  font-size: 32px;
+  color: #7a1f1f;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.property-location-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  font-size: 16px;
+}
+
+.property-rating-detail {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.property-specs {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.spec-label {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.spec-value {
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+}
+
+.property-specs .price-tier-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.property-specs .price-tier-budget { background: #e8f5e9; color: #2e7d32; }
+.property-specs .price-tier-mid { background: #e3f2fd; color: #1565c0; }
+.property-specs .price-tier-premium { background: #fff3e0; color: #e65100; }
+
+.nearby-places-detail h3,
+.property-description h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.places-list-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.place-tag-detail {
+  background-color: #f5f5f5;
+  color: #555;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 1px solid #e0e0e0;
+}
+
+.property-description p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Seller / Listed by section */
+.seller-info-section {
+  margin-top: 24px;
+  padding: 20px;
+  background: linear-gradient(135deg, #fdf8f6 0%, #f5ebe6 100%);
+  border-radius: 12px;
+  border: 1px solid #e8d5ce;
+}
+
+.seller-info-section h3 {
+  font-size: 18px;
+  color: #7a1f1f;
+  margin-bottom: 16px;
+}
+
+.seller-info-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.seller-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid #7a1f1f;
+}
+
+.seller-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seller-details {
+  flex: 1;
+}
+
+.seller-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.seller-role-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #7a1f1f;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+}
+
+.seller-address,
+.seller-email,
+.seller-phone {
+  margin: 4px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.view-seller-profile-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: transparent;
+  color: #7a1f1f;
+  border: 1px solid #7a1f1f;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.view-seller-profile-btn:hover {
+  background: #7a1f1f;
+  color: white;
+}
+
+.request-buy-block {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e8d5ce;
+}
+
+.request-buy-message {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.request-seller-btn {
+  padding: 10px 20px;
+  background: #7a1f1f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.request-seller-btn:hover:not(:disabled) {
+  background: #5a1515;
+}
+
+.request-seller-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.request-buy-success {
+  color: #2e7d32;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Rental Rules Section */
+.rental-rules-section {
+  background-color: #f9f9f9;
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid #7a1f1f;
+  margin-top: 24px;
+}
+
+.rental-rules-section h3 {
+  font-size: 20px;
+  color: #7a1f1f;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 12px;
+}
+
+.rental-rules-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rule-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background-color: white;
+  border-radius: 8px;
+  border-left: 4px solid #7a1f1f;
+}
+
+.rule-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.rule-content h4 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.rule-content p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.rules-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rules-list li {
+  color: #666;
+  line-height: 1.8;
+  padding-left: 20px;
+  position: relative;
+}
+
+.rules-list li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #7a1f1f;
+  font-weight: bold;
+}
+
+/* Payment Request Section */
+.payment-request-section {
+  background-color: #f0f8ff;
+  padding: 24px;
+  border-radius: 14px;
+  border: 2px solid #7a1f1f;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.payment-request-btn {
+  padding: 16px 32px;
+  background-color: #7a1f1f;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 500px;
+}
+
+.payment-request-btn:hover {
+  background-color: #5a1515;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(122, 31, 31, 0.3);
+}
+
+.payment-request-note {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Pricing Section */
+.pricing-section {
+  background-color: #fffdf9;
+  padding: 24px;
+  border-radius: 14px;
+  border: 2px solid #7a1f1f;
+}
+
+.pricing-section.payment-restricted {
+  background-color: #f8f9fa;
+  border-color: #6c757d;
+}
+
+.payment-restricted-msg {
+  color: #495057;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pricing-section h2 {
+  font-size: 24px;
+  color: #7a1f1f;
+  margin-bottom: 20px;
+}
+
+.pricing-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.pricing-tab {
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: 2px solid #7a1f1f;
+  background-color: transparent;
+  color: #7a1f1f;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pricing-tab:hover {
+  background-color: #f5f5f5;
+}
+
+.pricing-tab.active {
+  background-color: #7a1f1f;
+  color: #ffffff;
+}
+
+.pricing-details {
+  min-height: 200px;
+}
+
+.price-display {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.original-price {
+  font-size: 18px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.final-price {
+  font-size: 36px;
+  color: #7a1f1f;
+  font-weight: 700;
+}
+
+.discount {
+  font-size: 14px;
+  color: #28a745;
+  font-weight: 600;
+}
+
+.loan-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.loan-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.loan-item.emi {
+  background-color: #7a1f1f;
+  color: white;
+  font-size: 18px;
+}
+
+.loan-item.emi span,
+.loan-item.emi strong {
+  color: white;
+}
+
+.credit-card-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.emi-option {
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+}
+
+.emi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+}
+
+.interest-badge {
+  background-color: #ffc107;
+  color: #333;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.emi-amount {
+  font-size: 24px;
+  color: #7a1f1f;
+  font-weight: 700;
+}
+
+.pricing-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.buy-button {
+  width: 100%;
+  padding: 16px;
+  background-color: #7a1f1f;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buy-button:hover {
+  background-color: #5a1515;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(122, 31, 31, 0.3);
+}
+
+/* Reviews Section */
+.reviews-section {
+  margin-top: 32px;
+}
+
+.reviews-section h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.review-item-detail {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border-left: 4px solid #7a1f1f;
+}
+
+.review-header-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.reviewer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reviewer-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.pending-badge {
+  font-size: 12px;
+  color: #ff9800;
+  background-color: #fff3cd;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-block;
+  width: fit-content;
+}
+
+.pending-review {
+  border-left-color: #ff9800;
+  background-color: #fffbf0;
+}
+
+.review-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.review-stars .star {
+  font-size: 16px;
+  color: #ffd700;
+}
+
+.review-stars .star.empty {
+  color: #e0e0e0;
+}
+
+.review-rating {
+  margin-left: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.review-comment {
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Star Rating */
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star {
+  font-size: 20px;
+  color: #ffd700;
+  line-height: 1;
+}
+
+.star.filled {
+  color: #ffd700;
+}
+
+.star.half {
+  color: #ffd700;
+  opacity: 0.5;
+}
+
+.star.empty {
+  color: #e0e0e0;
+}
+
+.rating-value {
+  margin-left: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.review-count {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Loading and Error States */
+.loading-state,
+.error-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-state button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #7a1f1f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Rental Pricing Styles */
+.rental-option {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #7a1f1f;
+}
+
+.rental-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.rental-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.rental-item:hover {
+  border-color: #7a1f1f;
+  transform: translateX(4px);
+}
+
+.rental-item span:first-child {
+  font-size: 14px;
+  color: #666;
+}
+
+.rental-item strong {
+  font-size: 18px;
+  color: #333;
+  font-weight: 700;
+}
+
+.rental-item.total {
+  background: linear-gradient(135deg, #7a1f1f 0%, #5a1515 100%);
+  border-color: #7a1f1f;
+  padding: 18px 16px;
+}
+
+.rental-item.total span,
+.rental-item.total strong {
+  color: white;
+  font-size: 16px;
+}
+
+.rental-item.total strong {
+  font-size: 22px;
+}
+
+.rental-item.security {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+}
+
+.rental-item.security strong {
+  color: #7a1f1f;
+}
+
+.savings-badge {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 8px;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.security-deposit-info {
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px dashed #7a1f1f;
+  margin-bottom: 16px;
+}
+
+.deposit-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 20px;
+}
+
+.deposit-amount span {
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.large-price {
+  font-size: 42px !important;
+  color: #7a1f1f !important;
+  font-weight: 800 !important;
+}
+
+.deposit-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.deposit-details p {
+  margin: 0;
+  color: #666;
+  font-size: 15px;
+}
+
+.deposit-details strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.refundable-badge {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #c3e6cb;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rent-button {
+  background: linear-gradient(135deg, #7a1f1f 0%, #5a1515 100%);
+}
+
+.rent-button:hover {
+  background: linear-gradient(135deg, #5a1515 0%, #3a0f0f 100%);
+}
+
+/* Mobile Responsive */
+@media (max-width: 968px) {
+  .property-detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .image-carousel {
+    position: relative;
+  }
+
+  .carousel-main {
+    height: 400px;
+  }
+
+  .property-title-detail {
+    font-size: 24px;
+  }
+
+  .pricing-tabs {
+    flex-direction: column;
+  }
+
+  .pricing-tab {
+    width: 100%;
+  }
+
+  .rental-item {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .rental-item strong {
+    font-size: 20px;
+  }
+
+  .large-price {
+    font-size: 32px !important;
+  }
+}

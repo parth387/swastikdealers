@@ -1,0 +1,222 @@
+.terms-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px 120px 20px;
+}
+
+.terms-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #7a1f1f;
+}
+
+.terms-header h1 {
+  font-size: 42px;
+  color: #7a1f1f;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  font-style: italic;
+}
+
+.terms-content {
+  line-height: 1.8;
+}
+
+/* Disclaimer Section */
+.disclaimer-section {
+  margin-bottom: 40px;
+}
+
+.disclaimer-box {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+  border: 3px solid #7a1f1f;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.disclaimer-box h2 {
+  color: #7a1f1f;
+  font-size: 24px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.disclaimer-text {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.disclaimer-text strong {
+  color: #7a1f1f;
+  font-size: 18px;
+}
+
+/* Terms Sections */
+.terms-section {
+  margin-bottom: 40px;
+}
+
+.terms-section h2 {
+  font-size: 28px;
+  color: #7a1f1f;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.terms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.term-item {
+  background-color: #fffdf9;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #7a1f1f;
+}
+
+.term-item h3 {
+  font-size: 20px;
+  color: #7a1f1f;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.term-item p {
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.term-item ul {
+  margin: 12px 0;
+  padding-left: 25px;
+  color: #555;
+}
+
+.term-item ul li {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
+.term-item ul li::marker {
+  color: #7a1f1f;
+}
+
+.term-item strong {
+  color: #7a1f1f;
+  font-weight: 600;
+}
+
+/* Acknowledgment Section */
+.acknowledgment-section {
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+.acknowledgment-box {
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+  border: 2px solid #7a1f1f;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.acknowledgment-box h3 {
+  font-size: 22px;
+  color: #7a1f1f;
+  margin-bottom: 20px;
+}
+
+.acknowledgment-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.acknowledgment-box ul li {
+  padding: 10px 0 10px 30px;
+  position: relative;
+  color: #555;
+  line-height: 1.7;
+}
+
+.acknowledgment-box ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #7a1f1f;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.last-updated {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  color: #666;
+  font-size: 14px;
+}
+
+.last-updated strong {
+  color: #7a1f1f;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .terms-container {
+    padding: 20px 15px 100px 15px;
+  }
+
+  .terms-header h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .disclaimer-box {
+    padding: 20px;
+  }
+
+  .disclaimer-box h2 {
+    font-size: 20px;
+  }
+
+  .disclaimer-text {
+    font-size: 15px;
+  }
+
+  .terms-section h2 {
+    font-size: 24px;
+  }
+
+  .term-item {
+    padding: 15px;
+  }
+
+  .term-item h3 {
+    font-size: 18px;
+  }
+
+  .acknowledgment-box {
+    padding: 20px;
+  }
+
+  .acknowledgment-box h3 {
+    font-size: 20px;
+  }
+}

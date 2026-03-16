@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Path Debugger</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-image { margin: 20px 0; border: 2px solid #ccc; padding: 10px; }
+        .test-image img { max-width: 300px; max-height: 200px; }
+        .error { color: red; }
+        .success { color: green; }
+    </style>
+</head>
+<body>
+    <h1>Image Path Debugger</h1>
+    <p>Testing image paths from public folder...</p>
+    
+    <div class="test-image">
+        <h3>Test 1: Bandra Mumbai House Exterior</h3>
+        <p>Path: /Maharashtra/Mumbai/Bandra/house/bandra-mumbai-exterior.jpg</p>
+        <img src="/Maharashtra/Mumbai/Bandra/house/bandra-mumbai-exterior.jpg" 
+             alt="Bandra house exterior"
+             onerror="this.parentElement.innerHTML += '<p class=error>❌ Image failed to load</p>'"
+             onload="this.parentElement.innerHTML += '<p class=success>✅ Image loaded successfully</p>'">
+    </div>
+    
+    <div class="test-image">
+        <h3>Test 2: Satellite Ahmedabad House Exterior</h3>
+        <p>Path: /Gujrat/Ahmedabad/Satellite/house/satellite-ahmedabad-exterior.jpg</p>
+        <img src="/Gujrat/Ahmedabad/Satellite/house/satellite-ahmedabad-exterior.jpg" 
+             alt="Satellite house exterior"
+             onerror="this.parentElement.innerHTML += '<p class=error>❌ Image failed to load</p>'"
+             onload="this.parentElement.innerHTML += '<p class=success>✅ Image loaded successfully</p>'">
+    </div>
+    
+    <div class="test-image">
+        <h3>Test 3: Bandra Mumbai Flats Exterior</h3>
+        <p>Path: /Maharashtra/Mumbai/Bandra/flats/bandra-mumbai-exterior.jpg</p>
+        <img src="/Maharashtra/Mumbai/Bandra/flats/bandra-mumbai-exterior.jpg" 
+             alt="Bandra flats exterior"
+             onerror="this.parentElement.innerHTML += '<p class=error>❌ Image failed to load</p>'"
+             onload="this.parentElement.innerHTML += '<p class=success>✅ Image loaded successfully</p>'">
+    </div>
+    
+    <script>
+        console.log('Testing image paths...');
+        console.log('Base URL:', window.location.origin);
+    </script>
+</body>
+</html>

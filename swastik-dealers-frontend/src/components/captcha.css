@@ -1,0 +1,208 @@
+.captcha-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.captcha-modal {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.captcha-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.captcha-header h2 {
+  color: #7a1f1f;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.captcha-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.captcha-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.captcha-question {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.math-problem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.math-problem .number {
+  background: linear-gradient(135deg, #7a1f1f 0%, #5a1515 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  min-width: 60px;
+  text-align: center;
+}
+
+.math-problem .operator,
+.math-problem .equals {
+  color: #7a1f1f;
+  font-size: 28px;
+}
+
+.captcha-input {
+  font-size: 32px;
+  font-weight: bold;
+  width: 80px;
+  padding: 15px;
+  border: 3px solid #7a1f1f;
+  border-radius: 8px;
+  text-align: center;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.captcha-input:focus {
+  border-color: #5a1515;
+  box-shadow: 0 0 0 3px rgba(122, 31, 31, 0.1);
+}
+
+.captcha-input:disabled {
+  background: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.captcha-error {
+  background: #fee;
+  border: 1px solid #fcc;
+  color: #c33;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.captcha-success {
+  background: #efe;
+  border: 1px solid #cfc;
+  color: #3c3;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.captcha-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.captcha-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.captcha-button.primary {
+  background: linear-gradient(135deg, #7a1f1f 0%, #5a1515 100%);
+  color: white;
+}
+
+.captcha-button.primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5a1515 0%, #4a1010 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(122, 31, 31, 0.3);
+}
+
+.captcha-button.secondary {
+  background: #f0f0f0;
+  color: #333;
+  border: 2px solid #e0e0e0;
+}
+
+.captcha-button.secondary:hover:not(:disabled) {
+  background: #e0e0e0;
+  border-color: #ccc;
+}
+
+.captcha-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recaptcha-container {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+  min-height: 78px;
+}
+
+@media (max-width: 480px) {
+  .captcha-modal {
+    padding: 20px;
+  }
+
+  .math-problem {
+    font-size: 24px;
+  }
+
+  .math-problem .number {
+    padding: 12px 20px;
+    min-width: 50px;
+  }
+
+  .captcha-input {
+    width: 60px;
+    font-size: 24px;
+    padding: 12px;
+  }
+}

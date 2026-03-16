@@ -1,0 +1,243 @@
+/* =========================
+   HEADER LAYOUT
+========================= */
+.header {
+    height: 80px;           /* FIXED HEADER HEIGHT */
+    display: flex;
+    align-items: center;
+    background-color: bisque;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;          /* Header stays on top */
+  }
+  
+  
+/* =========================
+   LOGO WRAPPER
+========================= */
+.logo-wrapper {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -14px;
+}
+
+/* =========================
+   LOGO IMAGE
+========================= */
+.logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #ffffff;
+  padding: 4px;
+  z-index: 3;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  animation: logoFadeIn 1s ease-out;
+}
+
+/* =========================
+   RING BASE
+========================= */
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: slowRotate 18s linear infinite;
+
+}
+
+/* =========================
+   INNER RING (SOFT BREATH)
+========================= */
+.ring-inner {
+  width: 58px;
+  height: 58px;
+  animation: slowRotate 18s linear infinite;
+  border: 2px solid rgba(122, 31, 31, 0.6);
+
+}
+
+/* =========================
+   OUTER RING (SLOW ROTATION)
+========================= */
+.ring-outer {
+  width: 68px;
+  height: 68px;
+  border: 2px dashed rgba(122, 31, 31, 0.25);
+  animation: slowRotate 12s linear infinite;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+/* Calm breathing effect */
+@keyframes breathe {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.5;
+  }
+}
+
+/* Very slow premium rotation */
+@keyframes slowRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Logo entry */
+@keyframes logoFadeIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+  /* =========================
+     TITLE
+  ========================= */
+  .title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #7a1f1f;
+    margin-left: 14px;
+    animation: slideInLeft 1s ease-out;
+  }
+  
+  /* =========================
+     TAGLINE (RIGHT SIDE)
+  ========================= */
+  .tagline {
+    position: absolute;
+    right: 20px;
+    font-size: 14px;
+    font-style: italic;
+    color: #5a3e1b;
+    white-space: nowrap;
+    animation: slideInRight 1.2s ease-out;
+  }
+  
+  /* =========================
+     KEYFRAMES
+  ========================= */
+  
+  /* Logo entry */
+  @keyframes logoEnter {
+    from {
+      transform: rotate(-180deg) scale(0.4);
+      opacity: 0;
+    }
+    to {
+      transform: rotate(0) scale(1);
+      opacity: 1;
+    }
+  }
+  
+  /* Title slide */
+  @keyframes slideInLeft {
+    from {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  /* Tagline slide */
+  @keyframes slideInRight {
+    from {
+      transform: translateX(80px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  /* Ring animations */
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.6;
+    }
+    50% {
+      transform: scale(1.15);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes orbitX {
+    0%, 100% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(6px);
+    }
+  }
+  
+  @keyframes orbitY {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  
+  @media (max-width: 600px) {
+
+    .header {
+      height: auto;                 /* allow header to grow */
+      align-items: flex-start;
+      padding: 10px 16px;
+    }
+  
+    .brand-text {
+      flex-direction: column;       /* STACK text */
+      align-items: flex-start;
+      gap: 4px;
+      margin-left: 10px;
+    }
+  
+    .title {
+      font-size: 20px;
+      margin-top: 10px;
+      line-height: 1.2;
+    }
+  
+    .tagline {
+      position: static;             /* 🔥 KEY FIX */
+      font-size: 12px;
+      white-space: normal; 
+      margin-top: 15px;         /* allow wrap */
+      animation: slideInLeft 0.9s ease-out;
+    }
+  }
+  
